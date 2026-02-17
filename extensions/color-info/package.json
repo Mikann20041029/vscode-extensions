@@ -1,0 +1,45 @@
+{
+    "name": "mikann-color-info",
+    "displayName": "Color Info — HEX/RGB/HSL Converter",
+    "description": "Hover any color code to see all formats. Convert between HEX, RGB, HSL instantly.",
+    "version": "1.0.0",
+    "publisher": "mikanntools",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other",
+        "Visualization"
+    ],
+    "keywords": [
+        "color",
+        "hex",
+        "rgb",
+        "hsl",
+        "picker",
+        "convert",
+        "css"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Mikann20041029/vscode-extensions"
+    },
+    "activationEvents": [],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "mikann.colorToHex",
+                "title": "Convert Color to HEX"
+            },
+            {
+                "command": "mikann.colorToRgb",
+                "title": "Convert Color to RGB"
+            },
+            {
+                "command": "mikann.colorToHsl",
+                "title": "Convert Color to HSL"
+            }
+        ]
+    }
+}

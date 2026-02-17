@@ -1,0 +1,48 @@
+{
+    "name": "mikann-hash-text",
+    "displayName": "Hash Generator — MD5/SHA for Text",
+    "description": "Generate MD5, SHA-1, SHA-256, SHA-512 hash of selected text instantly in VS Code.",
+    "version": "1.0.0",
+    "publisher": "mikanntools",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "keywords": [
+        "hash",
+        "md5",
+        "sha",
+        "sha256",
+        "sha512",
+        "checksum",
+        "crypto"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Mikann20041029/vscode-extensions"
+    },
+    "activationEvents": [],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "mikann.hashSha256",
+                "title": "Hash Selection (SHA-256)"
+            },
+            {
+                "command": "mikann.hashSha512",
+                "title": "Hash Selection (SHA-512)"
+            },
+            {
+                "command": "mikann.hashMd5",
+                "title": "Hash Selection (MD5)"
+            },
+            {
+                "command": "mikann.hashSha1",
+                "title": "Hash Selection (SHA-1)"
+            }
+        ]
+    }
+}

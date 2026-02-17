@@ -1,0 +1,37 @@
+{
+    "name": "mikann-line-stats",
+    "displayName": "Line Stats — Count Lines, Words, Chars",
+    "description": "Show line count, word count, and character count for selected text or full file in status bar.",
+    "version": "1.0.0",
+    "publisher": "mikanntools",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "keywords": [
+        "count",
+        "lines",
+        "words",
+        "characters",
+        "stats",
+        "statistics"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Mikann20041029/vscode-extensions"
+    },
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "mikann.showStats",
+                "title": "Show File Statistics"
+            }
+        ]
+    }
+}

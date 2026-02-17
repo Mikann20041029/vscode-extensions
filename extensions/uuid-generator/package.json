@@ -1,0 +1,44 @@
+{
+    "name": "mikann-uuid-generator",
+    "displayName": "UUID Generator - Insert UUID",
+    "description": "Insert UUID v4 instantly at cursor position. Supports bulk generation and multiple formats.",
+    "version": "1.0.0",
+    "publisher": "mikanntools",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other",
+        "Snippets"
+    ],
+    "keywords": [
+        "uuid",
+        "guid",
+        "generator",
+        "random",
+        "id"
+    ],
+    "icon": "icon.png",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Mikann20041029/vscode-extensions"
+    },
+    "activationEvents": [],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "mikann.insertUuid",
+                "title": "Insert UUID v4"
+            },
+            {
+                "command": "mikann.insertUuid5",
+                "title": "Insert 5 UUIDs"
+            },
+            {
+                "command": "mikann.insertUuidNoDash",
+                "title": "Insert UUID (no dashes)"
+            }
+        ]
+    }
+}

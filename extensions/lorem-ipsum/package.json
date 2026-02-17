@@ -1,0 +1,42 @@
+{
+    "name": "mikann-lorem-ipsum",
+    "displayName": "Lorem Ipsum Insert",
+    "description": "Insert lorem ipsum placeholder text. Choose paragraphs, sentences, or words.",
+    "version": "1.0.0",
+    "publisher": "mikanntools",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Snippets"
+    ],
+    "keywords": [
+        "lorem",
+        "ipsum",
+        "placeholder",
+        "dummy",
+        "text"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Mikann20041029/vscode-extensions"
+    },
+    "activationEvents": [],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "mikann.loremParagraph",
+                "title": "Insert Lorem Ipsum (1 paragraph)"
+            },
+            {
+                "command": "mikann.lorem3",
+                "title": "Insert Lorem Ipsum (3 paragraphs)"
+            },
+            {
+                "command": "mikann.loremSentence",
+                "title": "Insert Lorem Ipsum (1 sentence)"
+            }
+        ]
+    }
+}

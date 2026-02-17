@@ -1,0 +1,56 @@
+{
+    "name": "mikann-case-converter",
+    "displayName": "Case Converter — camelCase, snake_case, etc",
+    "description": "Convert selected text to camelCase, PascalCase, snake_case, SCREAMING_SNAKE, kebab-case, or Title Case.",
+    "version": "1.0.0",
+    "publisher": "mikanntools",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Formatters"
+    ],
+    "keywords": [
+        "case",
+        "convert",
+        "camel",
+        "snake",
+        "kebab",
+        "pascal",
+        "title"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Mikann20041029/vscode-extensions"
+    },
+    "activationEvents": [],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "mikann.toCamel",
+                "title": "Convert to camelCase"
+            },
+            {
+                "command": "mikann.toPascal",
+                "title": "Convert to PascalCase"
+            },
+            {
+                "command": "mikann.toSnake",
+                "title": "Convert to snake_case"
+            },
+            {
+                "command": "mikann.toScreamSnake",
+                "title": "Convert to SCREAMING_SNAKE"
+            },
+            {
+                "command": "mikann.toKebab",
+                "title": "Convert to kebab-case"
+            },
+            {
+                "command": "mikann.toTitle",
+                "title": "Convert to Title Case"
+            }
+        ]
+    }
+}

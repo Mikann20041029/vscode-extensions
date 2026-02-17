@@ -1,0 +1,44 @@
+{
+    "name": "mikann-duplicate-finder",
+    "displayName": "Duplicate Line Finder & Remover",
+    "description": "Find and remove duplicate lines in your file. Highlights duplicates and cleans up with one command.",
+    "version": "1.0.0",
+    "publisher": "mikanntools",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other",
+        "Formatters"
+    ],
+    "keywords": [
+        "duplicate",
+        "remove",
+        "lines",
+        "unique",
+        "deduplicate",
+        "clean"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Mikann20041029/vscode-extensions"
+    },
+    "activationEvents": [],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "mikann.removeDuplicates",
+                "title": "Remove Duplicate Lines"
+            },
+            {
+                "command": "mikann.removeDuplicatesKeepOrder",
+                "title": "Remove Duplicate Lines (Keep Order)"
+            },
+            {
+                "command": "mikann.countDuplicates",
+                "title": "Count Duplicate Lines"
+            }
+        ]
+    }
+}

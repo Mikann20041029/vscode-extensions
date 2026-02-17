@@ -1,0 +1,39 @@
+{
+    "name": "mikann-json-sort",
+    "displayName": "JSON Sorter — Sort Keys Alphabetically",
+    "description": "Sort JSON object keys alphabetically. Supports nested objects and arrays.",
+    "version": "1.0.0",
+    "publisher": "mikanntools",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Formatters"
+    ],
+    "keywords": [
+        "json",
+        "sort",
+        "keys",
+        "alphabetical",
+        "format",
+        "organize"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Mikann20041029/vscode-extensions"
+    },
+    "activationEvents": [],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "mikann.jsonSort",
+                "title": "Sort JSON Keys"
+            },
+            {
+                "command": "mikann.jsonSortReverse",
+                "title": "Sort JSON Keys (Reverse)"
+            }
+        ]
+    }
+}

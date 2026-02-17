@@ -1,0 +1,39 @@
+{
+    "name": "mikann-base64-toggle",
+    "displayName": "Base64 Toggle — Encode/Decode",
+    "description": "Select text and instantly encode or decode Base64. One-click toggle.",
+    "version": "1.0.0",
+    "publisher": "mikanntools",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other",
+        "Formatters"
+    ],
+    "keywords": [
+        "base64",
+        "encode",
+        "decode",
+        "convert",
+        "toggle"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Mikann20041029/vscode-extensions"
+    },
+    "activationEvents": [],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "mikann.base64Encode",
+                "title": "Base64 Encode Selection"
+            },
+            {
+                "command": "mikann.base64Decode",
+                "title": "Base64 Decode Selection"
+            }
+        ]
+    }
+}

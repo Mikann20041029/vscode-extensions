@@ -1,0 +1,52 @@
+{
+    "name": "mikann-timestamp",
+    "displayName": "Timestamp Insert — Date/Time/Unix",
+    "description": "Insert timestamps in various formats: ISO, Unix, UTC, locale. Perfect for logs and documentation.",
+    "version": "1.0.0",
+    "publisher": "mikanntools",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other",
+        "Snippets"
+    ],
+    "keywords": [
+        "timestamp",
+        "date",
+        "time",
+        "unix",
+        "iso",
+        "insert"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Mikann20041029/vscode-extensions"
+    },
+    "activationEvents": [],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "mikann.tsIso",
+                "title": "Insert Timestamp (ISO 8601)"
+            },
+            {
+                "command": "mikann.tsUnix",
+                "title": "Insert Timestamp (Unix)"
+            },
+            {
+                "command": "mikann.tsUnixMs",
+                "title": "Insert Timestamp (Unix ms)"
+            },
+            {
+                "command": "mikann.tsUtc",
+                "title": "Insert Timestamp (UTC)"
+            },
+            {
+                "command": "mikann.tsLocal",
+                "title": "Insert Timestamp (Local)"
+            }
+        ]
+    }
+}
